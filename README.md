@@ -13,9 +13,9 @@
 
 ## Tautan Hasil Akhir
 
-- Video demonstrasi: https://youtu.be/YGOjNeTfJ0A?si=sTVR4SZy1PLyeRfo
-- Artikel Medium: _(isi tautan Medium)_
 - Dashboard: tablespot-cafe.web.app
+- Video demonstrasi: https://youtu.be/YGOjNeTfJ0A?si=sTVR4SZy1PLyeRfo
+- Artikel Medium: https://medium.com/@arsy1429/tablespot-sistem-monitoring-ketersediaan-kursi-dan-meja-kafe-berbasis-iot-menggunakan-esp32-s3-dan-009ad8a5a4ff 
 
 ---
 

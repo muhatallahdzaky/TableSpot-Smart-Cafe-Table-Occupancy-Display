@@ -13,9 +13,9 @@
 
 ## Tautan Hasil Akhir
 
-- Video demonstrasi: _(isi tautan YouTube)_
+- Video demonstrasi: https://youtu.be/YGOjNeTfJ0A?si=sTVR4SZy1PLyeRfo
 - Artikel Medium: _(isi tautan Medium)_
-- Dashboard: https://tablespot-cafe.web.app
+- Dashboard: tablespot-cafe.web.app
 
 ---
 

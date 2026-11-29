@@ -1,4 +1,4 @@
-# TableSpot -Smart Cafe Table Occupancy Display
+# TableSpot - Smart Cafe Table Occupancy Display
 
 **Tema proyek:** Smart Cafe Table Occupancy Display
 
